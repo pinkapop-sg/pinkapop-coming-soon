@@ -117,11 +117,11 @@
 
       <a
         class="button"
-        href="https://pinkapop-1st-drop.my.canva.site/"
+        href="https://script.google.com/macros/s/AKfycbyBYyKtTgdBeASvNM3o0hWDOc-H2DsgHle08RxMLmRNuexMrloSRPWKb6ED7kdOR6mn/exec"
         target="_blank"
         rel="noopener noreferrer"
       >
-        View Our Collection
+        Shop Our Collection
       </a>
 
       <a
@@ -131,15 +131,6 @@
         rel="noopener noreferrer"
       >
         Read Our Reviews
-      </a>
-
-      <a
-        class="button"
-        href="https://docs.google.com/forms/d/e/1FAIpQLSdRdJ0nB5lb8vh6MnCE8Qn9JUVBTiknNuRU-H82PsFL6zc1lA/viewform?usp=publish-editor"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Order Pinkapop
       </a>
 
       <a
@@ -154,10 +145,15 @@
     </div>
 
     <div class="footer">
-      © 2026 Pinkapop Collective Pte. Ltd.
+      © <span id="copyrightYear">2026</span> Pinkapop Collective Pte. Ltd.
     </div>
 
   </div>
+
+  <script>
+    document.getElementById("copyrightYear").textContent =
+      new Date().getFullYear();
+  </script>
 
 </body>
 </html>
